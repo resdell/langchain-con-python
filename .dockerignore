@@ -1,0 +1,94 @@
+# Git files
+.git
+.gitignore
+.gitattributes
+
+# Documentation
+README.md
+PROJECT_STRUCTURE.md
+*.md
+
+# Python cache and compiled files
+__pycache__
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+.tox
+.pytest_cache
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env/
+ENV/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Node modules (if any)
+node_modules/
+npm-debug.log
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+temp/
+tmp/
+*.tmp
+
+# Environment / secrets (never bake into the image)
+.env
+.env.example
+.env.local
+.env.development
+.env.production
+
+# Docker files
+Dockerfile*
+.dockerignore
+docker-compose*.yml
+
+# CI/CD files
+.github/
+.gitlab-ci.yml
+.travis.yml
+Jenkinsfile
+
+# Testing
+coverage/
+.coverage
+.nyc_output
+
+# Local development
+setup.py
+
+# Vector stores and models (should be mounted or downloaded at runtime)
+vectorstore/
+models/
+embeddings/
+documents/
+uploads/
+
+# Example documents (uploaded via the UI at runtime, not needed in the image)
+docs/
+
+# Claude Code local settings
+.claude/
